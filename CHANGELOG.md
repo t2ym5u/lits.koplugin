@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.2.1] - 2026-12-09
+
+### Changed
+- Picks up game-common 1.25.0: thick lines from the Display setting reach
+  more boards, the board zoom keeps clue bands on every side, and board
+  refreshes go through the screen.
+
 ## [1.2.0] - 2026-12-09
 
 ### Added
